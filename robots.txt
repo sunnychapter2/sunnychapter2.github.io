@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sunnychapter2.github.io/sitemap.xml
