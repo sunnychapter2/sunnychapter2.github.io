@@ -1,0 +1,32 @@
+{
+  "name": "챕터2기술자료",
+  "short_name": "챕터2기술자료",
+  "description": "경비지도사·물류관리사·주택관리사보·사회복지사 1급·공인중개사·소방시설관리사 1차 기출문제집·예상문제·기본서·핵심요약집. 현행 법령 기준, 휴대전화·갤럭시 탭 학습.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f5c4d",
+  "theme_color": "#0f5c4d",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
