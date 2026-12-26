@@ -51,7 +51,39 @@
           "url": "https://smartstore.naver.com/chapter2tech/products/13975249780",
           "priceCurrency": "KRW",
           "price": "59000",
-          "availability": "https://schema.org/InStock"
+          "availability": "https://schema.org/InStock",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": 0,
+              "currency": "KRW"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "KR"
+            },
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "handlingTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 0,
+                "maxValue": 1,
+                "unitCode": "DAY"
+              },
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 0,
+                "maxValue": 0,
+                "unitCode": "DAY"
+              }
+            }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "KR",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
         }
       },
       {
